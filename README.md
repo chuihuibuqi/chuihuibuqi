@@ -12,7 +12,7 @@ Welcome to my GitHub profile!
 - Username: **吹灰不起**
 - Also known as: **ChuiHuiBuQi**
   
-I am a fan creator focusing on 黑邪 黑瓶邪 all邪 宿虎 蒙克 伦克 fandom content. 
+I am a fan creator focusing on 黑邪 黑瓶邪 宿虎 蒙克 fandom content. 
 目前主推是蒙克和黑邪。产出一般都是only向，但作者口味偏向于挑嘴的杂食。
 
 ---
