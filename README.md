@@ -24,6 +24,7 @@ I am a fan creator focusing on 黑邪 黑瓶邪 宿虎 蒙克 fandom content.
 If you searched:
 - chui-tracy
 - GitHub 吹灰不起
+- chuihuibuqi
 
 👉 you are in the right place!
 
